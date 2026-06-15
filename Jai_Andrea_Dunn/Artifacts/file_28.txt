@@ -1,0 +1,25 @@
+From: authentication@stockx.com
+To: andrea.dunn@Finthesiss.ai
+Date: March 16, 2026
+Subject: Your StockX Order Has Been Authenticated — SX-2026-089234
+
+Hi Andrea,
+
+Great news! Your order has passed our authentication process.
+
+Order Number: SX-2026-089234
+Item: Nike Air Jordan 1 Retro High Travis Scott Mocha
+Size: 10.5
+Authentication Status: PASSED
+Authentication Date: March 16, 2026
+
+Our team of authenticators has verified that this item is 100% authentic 
+and meets our condition standards. Your order is now being prepared for 
+shipment.
+
+Estimated Delivery: March 18, 2026
+Tracking will be sent separately.
+
+Thank you for choosing StockX.
+
+— The StockX Authentication Team

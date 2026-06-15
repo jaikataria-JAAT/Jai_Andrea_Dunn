@@ -1,0 +1,11 @@
+order_id,product_name,size,sale_price,sale_date,buyer_region,condition
+ORD-2026-0001,Travis Scott Mocha,10.5,920.00,2026-11-28,NY,New
+ORD-2026-0002,Jordan 4 Bred,10.5,465.00,2026-11-27,CA,VNDS
+ORD-2026-0003,Jordan 1 High Chicago 2015,10.5,520.00,2026-11-26,TX,New
+ORD-2026-0004,Yeezy 350 Beluga,10.5,305.00,2026-11-25,FL,New
+ORD-2026-0005,Jordan 1 Low Travis Scott,10.5,380.00,2026-11-24,IL,New
+ORD-2026-0006,New Balance 990v5,11,140.00,2026-11-23,WA,Worn
+ORD-2026-0007,Jordan 1 High Chicago 2015,10.5,535.00,2026-11-22,MA,New
+ORD-2026-0008,Travis Scott Mocha,10.5,945.00,2026-11-21,PA,New
+ORD-2026-0009,Jordan 4 Bred,10.5,480.00,2026-11-20,OH,VNDS
+ORD-2026-0010,Yeezy 350 Beluga,10.5,315.00,2026-11-19,GA,New

@@ -1,0 +1,13 @@
+payout_id,amount,currency,status,arrival_date,method,description,balance_transaction
+PAY-001,150.00,USD,paid,2026-01-20,standard,Loop pack license payout,txn_001
+PAY-002,200.00,USD,paid,2026-02-25,standard,Drum kit exclusive payout,txn_002
+PAY-003,75.00,USD,paid,2026-03-15,standard,Beat lease payout,txn_003
+PAY-004,300.00,USD,paid,2026-04-10,standard,Custom production payout,txn_004
+PAY-005,125.00,USD,paid,2026-05-23,standard,5-beat pack payout,txn_005
+PAY-006,250.00,USD,paid,2026-06-27,standard,Drop intro music payout,txn_006
+PAY-007,180.00,USD,paid,2026-07-05,standard,Theme music payout,txn_007
+PAY-008,90.00,USD,paid,2026-08-20,standard,Film score payout,txn_008
+PAY-009,220.00,USD,paid,2026-09-15,standard,Game soundtrack payout,txn_009
+PAY-010,110.00,USD,paid,2026-10-10,standard,Music pack payout,txn_010
+PAY-011,175.00,USD,pending,2026-11-08,standard,Holiday bundle payout,txn_011
+PAY-012,350.00,USD,pending,2026-11-22,standard,Documentary score payout,txn_012

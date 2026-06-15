@@ -1,0 +1,8 @@
+transaction_id,date,amount,currency,status,type,description,counterparty,fee,net
+PAY-SNK-001,2026-06-22,380.00,USD,COMPLETED,RECEIVE,Sale: Jordan 1 Shadow,buyer123@gmail.com,11.40,368.60
+PAY-SNK-002,2026-07-15,420.00,USD,COMPLETED,RECEIVE,Sale: Yeezy 700 Wave Runner,buyer456@gmail.com,12.60,407.40
+PAY-SNK-003,2026-08-30,275.00,USD,COMPLETED,RECEIVE,Sale: Dunk Low Panda,buyer789@gmail.com,8.25,266.75
+PAY-SNK-004,2026-09-18,520.00,USD,COMPLETED,RECEIVE,Sale: Jordan 1 Chicago 2015,buyer321@gmail.com,15.60,504.40
+PAY-SNK-005,2026-10-05,450.00,USD,COMPLETED,RECEIVE,Sale: Jordan 4 White Cement,buyer654@gmail.com,13.50,436.50
+PAY-SNK-006,2026-10-22,310.00,USD,COMPLETED,RECEIVE,Sale: Yeezy 350 Zebra,buyer987@gmail.com,9.30,300.70
+PAY-SNK-007,2026-11-08,800.00,USD,COMPLETED,RECEIVE,Q4 Sneaker Resale Batch,buyer111@gmail.com,24.00,776.00

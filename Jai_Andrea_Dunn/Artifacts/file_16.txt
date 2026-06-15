@@ -1,0 +1,23 @@
+CFA Level 2 — Fixed Income Module
+Duration and Convexity
+
+Effective duration measures the sensitivity of a bond's price to a 
+parallel shift in the benchmark yield curve. It is calculated as:
+
+EffDur = (PV_- - PV_+) / (2 * PV_0 * Δy)
+
+Where PV_- is the price when yields decrease, PV_+ is the price when 
+yields increase, and Δy is the change in yield.
+
+Key points:
+- Modified duration assumes a flat yield curve
+- Effective duration accounts for embedded options
+- Portfolio duration is the weighted average of individual bond durations
+
+Convexity adjustment improves price change estimation:
+%ΔPV ≈ -EffDur * Δy + 0.5 * Convexity * (Δy)²
+
+Practice problem: A bond with effective duration of 5.2 and convexity 
+of 45 experiences a 50bp yield increase. Estimated price change?
+
+Answer: -5.2 * 0.005 + 0.5 * 45 * (0.005)² = -2.54%

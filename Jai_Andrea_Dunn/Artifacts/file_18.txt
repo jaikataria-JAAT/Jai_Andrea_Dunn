@@ -1,0 +1,27 @@
+CFA Level 2 — Equity Valuation Module
+Free Cash Flow Valuation
+
+FCFF (Free Cash Flow to Firm):
+FCFF = NI + NCC + Int*(1-t) - FCInv - WCInv
+
+Alternative formula from EBIT:
+FCFF = EBIT*(1-t) + Dep - FCInv - WCInv
+
+FCFE (Free Cash Flow to Equity):
+FCFE = FCFF - Int*(1-t) + Net Borrowing
+
+Or from net income:
+FCFE = NI + NCC - FCInv - WCInv + Net Borrowing
+
+Key relationships:
+- FCFF is used with WACC to value the firm
+- FCFE is used with cost of equity to value equity
+- If leverage is stable, FCFE is preferred
+- If leverage is changing, FCFF is preferred
+
+Terminal value approaches:
+1. Gordon growth model: TV = FCFF_(n+1) / (WACC - g)
+2. Exit multiple approach: TV = EBITDA_n * multiple
+
+Practice tip: Always check whether the problem gives you FCFF or 
+FCFE and whether you need to calculate firm value or equity value.

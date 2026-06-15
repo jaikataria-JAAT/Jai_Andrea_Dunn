@@ -1,0 +1,16 @@
+folder_id,name,parent_id,created_time,modified_time,owner_email,status,path
+folder_001,My Drive,root,2024-03-15T00:00:00Z,2026-11-29T00:00:00Z,andrea.dunn@Finthesiss.ai,active,/
+folder_002,Sneaker Con,folder_001,2026-10-01T00:00:00Z,2026-11-29T00:00:00Z,andrea.dunn@Finthesiss.ai,active,/Sneaker Con/
+folder_003,Receipts,folder_002,2026-10-01T00:00:00Z,2026-11-29T00:00:00Z,andrea.dunn@Finthesiss.ai,active,/Sneaker Con/Receipts/
+folder_004,Archive,folder_003,2025-01-01T00:00:00Z,2025-08-12T00:00:00Z,andrea.dunn@Finthesiss.ai,active,/Sneaker Con/Receipts/Archive/
+folder_005,Emails,folder_002,2026-10-01T00:00:00Z,2026-11-29T00:00:00Z,andrea.dunn@Finthesiss.ai,active,/Sneaker Con/Emails/
+folder_006,Sneaker Photos,folder_001,2026-01-01T00:00:00Z,2026-11-24T00:00:00Z,andrea.dunn@Finthesiss.ai,active,/Sneaker Photos/
+folder_007,ANDUbeats,folder_001,2024-06-01T00:00:00Z,2026-11-15T00:00:00Z,andrea.dunn@Finthesiss.ai,active,/ANDUbeats/
+folder_008,Finance,folder_007,2024-06-01T00:00:00Z,2026-11-15T00:00:00Z,andrea.dunn@Finthesiss.ai,active,/ANDUbeats/Finance/
+folder_009,Personal,folder_001,2024-03-15T00:00:00Z,2026-11-28T00:00:00Z,andrea.dunn@Finthesiss.ai,active,/Personal/
+folder_010,Budget,folder_009,2024-03-15T00:00:00Z,2026-11-28T00:00:00Z,andrea.dunn@Finthesiss.ai,active,/Personal/Budget/
+folder_011,Archive,folder_010,2025-01-01T00:00:00Z,2025-04-01T00:00:00Z,andrea.dunn@Finthesiss.ai,active,/Personal/Budget/Archive/
+folder_012,CFA,folder_001,2026-01-01T00:00:00Z,2026-11-01T00:00:00Z,andrea.dunn@Finthesiss.ai,active,/CFA/
+folder_013,Study Notes,folder_012,2026-01-01T00:00:00Z,2026-11-01T00:00:00Z,andrea.dunn@Finthesiss.ai,active,/CFA/Study Notes/
+folder_014,SCORE,folder_001,2025-09-01T00:00:00Z,2026-10-05T00:00:00Z,andrea.dunn@Finthesiss.ai,active,/SCORE/
+folder_015,Lesson Plans,folder_014,2025-09-01T00:00:00Z,2026-10-05T00:00:00Z,andrea.dunn@Finthesiss.ai,active,/SCORE/Lesson Plans/

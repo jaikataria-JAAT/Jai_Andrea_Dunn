@@ -1,0 +1,16 @@
+transaction_id,account_id,date,name,type,amount,currency,category,status,pending
+txn-001,plaid-acc-chase-001,2026-11-25,DoorDash,debit,35.47,USD,Dining,pending,false
+txn-002,plaid-acc-chase-001,2026-11-24,PATH Train,debit,127.00,USD,Transportation,posted,true
+txn-003,plaid-acc-chase-001,2026-11-23,Whole Foods,debit,89.32,USD,Groceries,posted,true
+txn-004,plaid-acc-chase-001,2026-11-22,Razza Pizza,debit,42.00,USD,Dining,posted,true
+txn-005,plaid-acc-chase-001,2026-11-21,Spotify,debit,10.99,USD,Subscriptions,posted,true
+txn-006,plaid-acc-chase-001,2026-11-20,Schweser CFA,debit,100.00,USD,Education,posted,true
+txn-007,plaid-acc-chase-001,2026-11-19,Pershing Field Rec,debit,25.00,USD,Recreation,posted,true
+txn-008,plaid-acc-chase-001,2026-11-18,Linda Dunn,debit,300.00,USD,Family Support,posted,true
+txn-009,plaid-acc-chase-001,2026-11-17,Amara Dunn,debit,250.00,USD,Family Support,posted,true
+txn-010,plaid-acc-chase-001,2026-11-16,Netflix,debit,15.99,USD,Subscriptions,posted,true
+txn-011,plaid-acc-marcus-002,2026-11-15,Employer Deposit,credit,6800.00,USD,Payroll,posted,true
+txn-012,plaid-acc-marcus-002,2026-11-01,Transfer from Chase,credit,1500.00,USD,Transfer,posted,true
+txn-013,plaid-acc-chase-001,2026-10-28,Crypto DCA,debit,150.00,USD,Investment,posted,true
+txn-014,plaid-acc-chase-001,2026-10-15,Brokerage Transfer,debit,300.00,USD,Investment,posted,true
+txn-015,plaid-acc-chase-001,2026-10-01,401(k) Contribution,debit,475.00,USD,Retirement,posted,true

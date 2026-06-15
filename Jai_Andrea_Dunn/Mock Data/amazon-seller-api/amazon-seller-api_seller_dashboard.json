@@ -1,0 +1,77 @@
+{
+  "seller_id": "SELL-ANDU-2026",
+  "seller_name": "Andrea Dunn",
+  "store_name": "ANDUbeats Kicks",
+  "account_status": "Active",
+  "account_created": "2024-03-15",
+  "seller_rating": 97.8,
+  "total_sales_12mo": 24,
+  "total_revenue_12mo": 12450.0,
+  "active_listings_count": 6,
+  "pending_orders_count": 1,
+  "return_rate": 0.0,
+  "cancellation_rate": 0.0,
+  "late_shipment_rate": 0.0,
+  "prime_eligible": false,
+  "business_address": {
+    "name": "Andrea Dunn",
+    "line1": "200 Washington Blvd",
+    "line2": "Apt 4C",
+    "city": "Jersey City",
+    "state": "NJ",
+    "postal": "07310",
+    "country": "US"
+  },
+  "contact_email": "andrea.dunn@Finthesiss.ai",
+  "contact_phone": "201-555-0147",
+  "tax_info": {
+    "tax_id": "XX-XXX1234",
+    "tax_classification": "Individual",
+    "1099_eligible": true
+  },
+  "payment_method": {
+    "type": "Bank Account",
+    "bank_name": "Chase",
+    "account_mask": "4242",
+    "routing_mask": "0210"
+  },
+  "performance_targets": {
+    "sales_target_q4_2026": 3000.0,
+    "current_q4_revenue": 1245.0,
+    "target_progress_pct": 41.5
+  },
+  "recent_feedback": [
+    {
+      "date": "2026-11-20",
+      "rating": 5,
+      "comment": "Fast shipping, authentic kicks. Will buy again!",
+      "buyer": "sneakerhead_nyc"
+    },
+    {
+      "date": "2026-10-15",
+      "rating": 5,
+      "comment": "Exactly as described. Deadstock condition.",
+      "buyer": "jordan_collector_88"
+    },
+    {
+      "date": "2026-09-22",
+      "rating": 4,
+      "comment": "Great shoes, slight delay in shipping but worth it.",
+      "buyer": "kickvault_regular"
+    }
+  ],
+  "pending_actions": [
+    {
+      "action_type": "listing_review",
+      "priority": "medium",
+      "message": "Review pricing on Travis Scott Mocha listing \u2014 market has shifted",
+      "due_date": "2026-11-30"
+    },
+    {
+      "action_type": "authentication_update",
+      "priority": "low",
+      "message": "Update authentication photos for Jordan 4 Bred",
+      "due_date": "2026-12-01"
+    }
+  ]
+}

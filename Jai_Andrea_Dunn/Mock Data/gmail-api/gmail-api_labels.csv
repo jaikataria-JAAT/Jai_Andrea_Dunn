@@ -1,0 +1,16 @@
+id,name,type,messages_total,messages_unread,threads_total,threads_unread,label_list_visibility
+Label_1,INBOX,system,2840,12,1240,8,INBOX
+Label_2,SENT,system,1560,8,890,5,SENT
+Label_3,DRAFT,system,890,5,450,3,DRAFT
+Label_4,IMPORTANT,system,1420,6,680,4,IMPORTANT
+Label_5,TRASH,system,320,2,120,1,TRASH
+Label_6,SPAM,system,180,1,80,1,SPAM
+Label_7,STARRED,system,560,3,280,2,STARRED
+Label_8,UNREAD,system,420,3,180,2,UNREAD
+Label_9,PROMOTIONS,system,2100,4,890,3,CATEGORY_PROMOTIONS
+Label_10,SOCIAL,system,1240,3,560,2,CATEGORY_SOCIAL
+Label_11,UPDATES,system,890,2,340,1,CATEGORY_UPDATES
+Label_12,FORUMS,system,450,1,180,1,CATEGORY_FORUMS
+Label_13,Sneaker Con,user,1560,5,780,3,Sneaker Con
+Label_14,CFA Study,user,890,3,450,2,CFA Study
+Label_15,ANDUbeats,user,620,2,310,1,ANDUbeats

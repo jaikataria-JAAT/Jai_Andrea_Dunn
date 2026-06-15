@@ -1,0 +1,9 @@
+account_id,code,name,type,tax_type,status,description,enable_payments_to_account
+ACC-001,100,Sales - Beat Licenses,REVENUE,Tax on Sales,ACTIVE,Income from beat licensing,true
+ACC-002,200,Sales - Custom Production,REVENUE,Tax on Sales,ACTIVE,Income from custom beats,true
+ACC-003,300,Sales - Sound Packs,REVENUE,Tax on Sales,ACTIVE,Income from drum kits and loops,true
+ACC-004,400,Cost of Goods Sold,DIRECTCOSTS,Tax on Expenses,ACTIVE,Sample clearance and production costs,false
+ACC-005,500,Studio Equipment,OVERHEAD,Tax on Expenses,ACTIVE,"FL Studio, MIDI controllers, monitors",false
+ACC-006,600,Marketing,OVERHEAD,Tax on Expenses,ACTIVE,Social media ads and promotions,false
+ACC-007,700,Bank Fees,OVERHEAD,Tax on Expenses,ACTIVE,Payment processing fees,false
+ACC-008,800,Legal & Accounting,OVERHEAD,Tax on Expenses,ACTIVE,Contract review and tax prep,false

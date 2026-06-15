@@ -1,0 +1,25 @@
+CFA Level 2 — Derivatives Module
+Black-Scholes-Merton Option Pricing Model
+
+The BSM model values European options using five inputs:
+1. Underlying price (S)
+2. Exercise price (X)
+3. Risk-free rate (r)
+4. Time to expiration (T)
+5. Volatility of underlying (σ)
+
+Call option value: c = S*N(d1) - X*e^(-rT)*N(d2)
+Put option value: p = X*e^(-rT)*N(-d2) - S*N(-d1)
+
+Where:
+d1 = [ln(S/X) + (r + σ²/2)*T] / (σ*√T)
+d2 = d1 - σ*√T
+
+Greeks summary:
+Delta: ∂c/∂S (sensitivity to underlying price)
+Gamma: ∂²c/∂S² (rate of change of delta)
+Theta: ∂c/∂T (sensitivity to time decay)
+Vega: ∂c/∂σ (sensitivity to volatility)
+Rho: ∂c/∂r (sensitivity to interest rates)
+
+For CFA exam: Focus on interpreting Greeks, not deriving formulas.

@@ -1,0 +1,16 @@
+sale_id,row_id,shoe_name,sale_date,sale_price,platform,status,notes
+sale-001,SKR-001,Jordan 1 High Chicago 2015,2026-06-15,480.00,StockX,Completed,Buyer from NYC
+sale-002,SKR-003,Travis Scott Mocha,2026-09-20,895.00,StockX,Completed,Quick flip
+sale-003,SKR-005,Yeezy 350 Beluga,2026-08-10,295.00,eBay,Completed,Local buyer
+sale-004,SKR-007,Jordan 1 Bred,2024-12-01,410.00,StockX,Completed,Holiday sale
+sale-005,SKR-001,Jordan 1 High Chicago 2015,2025-06-15,460.00,StockX,Completed,Earlier sale
+sale-006,SKR-010,Jordan 11 Concord,2026-05-20,260.00,StockX,Completed,Spring cleaning
+sale-007,SKR-011,Dunk Low Syracuse,2026-04-15,170.00,eBay,Completed,College student
+sale-008,SKR-014,Travis Scott Jordan 6 Olive,2026-07-22,400.00,StockX,Completed,Summer drop
+sale-009,SKR-016,Jordan 4 Fire Red,2026-03-10,290.00,StockX,Completed,Pre-con sale
+sale-010,SKR-017,Yeezy 350 Zebra,2026-02-28,230.00,eBay,Completed,Valentine buyer
+sale-011,SKR-018,Jordan 1 Dark Mocha,2026-01-15,360.00,StockX,Completed,New year sale
+sale-012,SKR-020,Dunk Low Chunky Dunky,2026-10-05,850.00,StockX,Completed,Halloween sale
+sale-013,SKR-002,Jordan 4 Bred,2026-11-25,465.00,Pending,Pending,Sneaker Con prep
+sale-014,SKR-004,New Balance 990v5,2026-11-26,140.00,Pending,Pending,Sneaker Con prep
+sale-015,SKR-006,Jordan 1 Low Travis Scott,2026-11-27,380.00,Pending,Pending,Sneaker Con prep

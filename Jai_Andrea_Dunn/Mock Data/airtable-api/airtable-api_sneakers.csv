@@ -1,0 +1,21 @@
+record_id,shoe_name,size,acquisition_cost,stockx_comp,condition,row_id,last_updated,purchase_date,purchase_source,notes
+rec-001,Jordan 1 High Chicago 2015,10.5,850.00,520.00,Deadstock,SKR-001,2026-11-18,2024-06-15,StockX,Grail hold
+rec-002,Jordan 4 Bred,10.5,220.00,485.00,VNDS,SKR-002,2026-11-18,2019-05-20,Retail,Grail confirm before listing
+rec-003,Travis Scott Mocha,10.5,1380.00,950.00,Deadstock,SKR-003,2026-11-18,2026-03-15,StockX,Check receipt for cost
+rec-004,New Balance 990v5,11,180.00,145.00,Worn 2x,SKR-004,2026-11-18,2024-09-10,New Balance,Confirmed sell
+rec-005,Yeezy 350 Beluga,10.5,280.00,310.00,Deadstock,SKR-005,2026-11-18,2025-01-20,StockX,Confirmed sell
+rec-006,Jordan 1 Low Travis Scott,10.5,620.00,380.00,Deadstock,SKR-006,2026-11-18,2025-08-15,StockX,Confirmed sell
+rec-007,Jordan 1 Bred,10.5,180.00,420.00,VNDS,SKR-007,2024-03-10,2020-03-10,Retail,Not for sale
+rec-008,Jordan 4 Bred (2012),10.5,200.00,475.00,VNDS,SKR-008,2026-11-18,2012-04-01,Retail,Old release
+rec-009,Jordan 3 Black Cement,10.5,240.00,365.00,Sold,SKR-009,2026-11-18,2023-02-28,StockX,Already sold 2025
+rec-010,Jordan 11 Concord,10.5,300.00,275.00,Deadstock,SKR-010,2026-11-18,2021-11-15,StockX,Hold
+rec-011,Dunk Low Syracuse,10.5,120.00,175.00,Deadstock,SKR-011,2026-11-18,2024-04-15,StockX,Hold
+rec-012,Air Force 1 White,10.5,90.00,90.00,Deadstock,SKR-012,2026-11-18,2025-06-01,Nike,Hold
+rec-013,Jordan 1 Royal Toe,10.5,200.00,285.00,Deadstock,SKR-013,2026-11-18,2024-08-20,StockX,Hold
+rec-014,Travis Scott Jordan 6 Olive,10.5,380.00,400.00,Deadstock,SKR-014,2026-11-18,2023-10-12,StockX,Hold
+rec-015,New Balance 992 Grey,10.5,190.00,200.00,Deadstock,SKR-015,2026-11-18,2024-11-01,New Balance,Hold
+rec-016,Jordan 4 Fire Red,10.5,210.00,295.00,Deadstock,SKR-016,2026-11-18,2025-05-15,Retail,Hold
+rec-017,Yeezy 350 Zebra,10.5,260.00,235.00,Deadstock,SKR-017,2026-11-18,2024-03-20,StockX,Hold
+rec-018,Jordan 1 Dark Mocha,10.5,220.00,365.00,Deadstock,SKR-018,2026-11-18,2025-02-15,StockX,Hold
+rec-019,Jordan 5 Raging Bull,10.5,200.00,255.00,Deadstock,SKR-019,2026-11-18,2024-07-10,Retail,Hold
+rec-020,Dunk Low Chunky Dunky,10.5,850.00,855.00,Deadstock,SKR-020,2026-11-18,2023-09-05,StockX,Hold

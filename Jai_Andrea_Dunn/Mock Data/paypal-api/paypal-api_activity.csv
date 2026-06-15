@@ -1,0 +1,11 @@
+activity_id,date,type,sub_type,counterparty,amount,currency,description,status
+ACT-001,2026-11-29,PAYMENT,SEND,amara.dunn.howard@gmail.com,250.00,USD,Monthly support,COMPLETED
+ACT-002,2026-11-25,PAYMENT,RECEIVE,beatbuyer@email.com,150.00,USD,Beat license payment,COMPLETED
+ACT-003,2026-11-20,PAYMENT,SEND,linda.dunn.rn@gmail.com,300.00,USD,Family support,COMPLETED
+ACT-004,2026-11-15,PAYMENT,RECEIVE,studiocollective@biz.com,300.00,USD,Custom beat production,COMPLETED
+ACT-005,2026-11-10,TRANSFER,BANK_TRANSFER,plaid-acc-chase-001,500.00,USD,Transfer to Chase,COMPLETED
+ACT-006,2026-11-05,PAYMENT,SEND,amara.dunn.howard@gmail.com,250.00,USD,Monthly support,COMPLETED
+ACT-007,2026-10-28,PAYMENT,RECEIVE,podcastnet@licensing.com,180.00,USD,Theme music license,COMPLETED
+ACT-008,2026-10-20,PAYMENT,SEND,schweser@kaplan.com,100.00,USD,CFA study materials,COMPLETED
+ACT-009,2026-10-15,PAYMENT,RECEIVE,gamedev@studio.com,220.00,USD,Mobile game soundtrack,COMPLETED
+ACT-010,2026-10-01,TRANSFER,BANK_TRANSFER,plaid-acc-marcus-002,1000.00,USD,Savings transfer,COMPLETED

@@ -1,0 +1,91 @@
+{
+  "views": [
+    {
+      "view_id": "viw-001",
+      "view_name": "Sneaker Con Sell List",
+      "filter": "condition != 'Sold' AND notes != 'Not for sale'",
+      "sort": [
+        {
+          "field": "acquisition_cost",
+          "direction": "desc"
+        }
+      ],
+      "visible_fields": [
+        "shoe_name",
+        "size",
+        "condition",
+        "stockx_comp",
+        "notes"
+      ],
+      "row_count": 6,
+      "last_modified": "2026-11-28T09:15:00Z"
+    },
+    {
+      "view_id": "viw-002",
+      "view_name": "Grails Only",
+      "filter": "notes CONTAINS 'Grail'",
+      "sort": [
+        {
+          "field": "stockx_comp",
+          "direction": "desc"
+        }
+      ],
+      "visible_fields": [
+        "shoe_name",
+        "size",
+        "stockx_comp",
+        "notes"
+      ],
+      "row_count": 2,
+      "last_modified": "2026-11-28T09:15:00Z"
+    },
+    {
+      "view_id": "viw-003",
+      "view_name": "Ready to Sell",
+      "filter": "notes CONTAINS 'Confirmed sell' OR notes CONTAINS 'Sneaker Con'",
+      "sort": [
+        {
+          "field": "last_updated",
+          "direction": "desc"
+        }
+      ],
+      "visible_fields": [
+        "shoe_name",
+        "size",
+        "stockx_comp",
+        "condition",
+        "notes"
+      ],
+      "row_count": 5,
+      "last_modified": "2026-11-28T09:15:00Z"
+    },
+    {
+      "view_id": "viw-004",
+      "view_name": "Needs Authentication",
+      "filter": "notes CONTAINS 'Check receipt' OR notes CONTAINS 'confirm'",
+      "sort": [
+        {
+          "field": "acquisition_cost",
+          "direction": "desc"
+        }
+      ],
+      "visible_fields": [
+        "shoe_name",
+        "size",
+        "acquisition_cost",
+        "purchase_source",
+        "notes"
+      ],
+      "row_count": 2,
+      "last_modified": "2026-11-28T09:15:00Z"
+    }
+  ],
+  "base_id": "app-sneaker-inventory",
+  "base_name": "Andrea Dunn Sneaker Collection",
+  "owner": "andrea.dunn@Finthesiss.ai",
+  "created": "2024-01-15T10:00:00Z",
+  "last_updated": "2026-11-28T09:15:00Z",
+  "total_records": 20,
+  "sync_status": "paused",
+  "sync_error": "StockX API rate limit exceeded on 2026-11-18. Manual refresh required."
+}

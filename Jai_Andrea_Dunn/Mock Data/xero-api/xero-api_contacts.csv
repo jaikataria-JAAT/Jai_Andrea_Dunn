@@ -1,0 +1,13 @@
+contact_id,name,first_name,last_name,email,is_customer,is_supplier,status,account_number
+CONT-001,BeatBuyer LLC,BeatBuyer,LLC,contact@beatbuyer.com,true,false,ACTIVE,BB-001
+CONT-002,ProducerMark,Mark,Producer,mark@producerstudio.net,true,false,ACTIVE,PM-002
+CONT-003,SoundCloud User,SoundCloud,User,user@soundcloud.com,true,false,ACTIVE,SC-003
+CONT-004,Studio Collective,Studio,Collective,booking@studiocollective.co,true,false,ACTIVE,SC-004
+CONT-005,Indie Artist Jay,Jay,Indie,jay@indiemusic.com,true,false,ACTIVE,IA-005
+CONT-006,Local Radio,Radio,Local,music@localradio.fm,true,false,ACTIVE,LR-006
+CONT-007,Podcast Network,Podcast,Network,licensing@podcastnet.com,true,false,ACTIVE,PN-007
+CONT-008,Film Student Crew,Film,Crew,crew@filmstudent.edu,true,false,ACTIVE,FC-008
+CONT-009,Game Dev Studio,Game,Dev,audio@gamedevstudio.com,true,false,ACTIVE,GD-009
+CONT-010,YouTube Creator,YouTube,Creator,biz@ytcreator.com,true,false,ACTIVE,YC-010
+CONT-011,BeatMarketplace,Beat,Marketplace,sales@beatmarketplace.com,true,false,ACTIVE,BM-011
+CONT-012,Indie Film Director,Indie,Director,director@indiefilm.co,true,false,ACTIVE,ID-012

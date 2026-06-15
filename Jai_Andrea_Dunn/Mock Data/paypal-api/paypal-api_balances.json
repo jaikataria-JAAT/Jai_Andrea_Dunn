@@ -1,0 +1,27 @@
+{
+  "balances": [
+    {
+      "currency": "USD",
+      "available": "1250.00",
+      "held": "0.00",
+      "pending": "0.00"
+    }
+  ],
+  "account_id": "paypal-acc-001",
+  "account_status": "VERIFIED",
+  "account_type": "BUSINESS",
+  "business_info": {
+    "business_name": "ANDUbeats LLC",
+    "business_address": {
+      "line1": "200 Washington Blvd",
+      "city": "Jersey City",
+      "state": "NJ",
+      "postal_code": "07310",
+      "country_code": "US"
+    },
+    "business_category": "MUSIC_AND_AUDIO",
+    "business_subcategory": "MUSIC_PRODUCTION"
+  },
+  "primary_currency": "USD",
+  "time_zone": "America/New_York"
+}

@@ -1,0 +1,76 @@
+{
+  "accounts": [
+    {
+      "account_id": "plaid-acc-chase-001",
+      "name": "Chase Checking",
+      "type": "depository",
+      "subtype": "checking",
+      "balances": {
+        "available": 3200.0,
+        "current": 3200.0,
+        "currency": "USD"
+      },
+      "mask": "4242"
+    },
+    {
+      "account_id": "plaid-acc-marcus-002",
+      "name": "Marcus HYSA",
+      "type": "depository",
+      "subtype": "savings",
+      "balances": {
+        "available": 8500.0,
+        "current": 8500.0,
+        "currency": "USD"
+      },
+      "mask": "8899"
+    },
+    {
+      "account_id": "plaid-acc-401k-003",
+      "name": "Castleton 401(k)",
+      "type": "investment",
+      "subtype": "401k",
+      "balances": {
+        "available": null,
+        "current": 18500.0,
+        "currency": "USD"
+      },
+      "mask": "1123"
+    },
+    {
+      "account_id": "plaid-acc-brokerage-004",
+      "name": "Herongate Brokerage",
+      "type": "investment",
+      "subtype": "brokerage",
+      "balances": {
+        "available": null,
+        "current": 28200.0,
+        "currency": "USD"
+      },
+      "mask": "5567"
+    },
+    {
+      "account_id": "plaid-acc-crypto-005",
+      "name": "Coinbase Wallet",
+      "type": "investment",
+      "subtype": "crypto",
+      "balances": {
+        "available": null,
+        "current": 6200.0,
+        "currency": "USD"
+      },
+      "mask": "9901"
+    }
+  ],
+  "total_balance": {
+    "available": 11700.0,
+    "current": 56600.0,
+    "currency": "USD"
+  },
+  "item": {
+    "item_id": "plaid-item-001",
+    "institution_id": "ins_1",
+    "institution_name": "Chase",
+    "update_type": "background",
+    "consent_expiration_time": "2027-06-15T00:00:00Z"
+  }
+}

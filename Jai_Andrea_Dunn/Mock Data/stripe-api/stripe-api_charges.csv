@@ -1,0 +1,13 @@
+charge_id,amount,currency,status,paid,captured,created,description,customer_id,payment_method
+CHG-001,150.00,USD,succeeded,true,true,2026-01-15T10:30:00Z,Loop pack license,cus-beat-001,card_001
+CHG-002,200.00,USD,succeeded,true,true,2026-02-20T14:15:00Z,Drum kit exclusive,cus-beat-002,card_002
+CHG-003,75.00,USD,succeeded,true,true,2026-03-10T09:45:00Z,Beat lease non-exclusive,cus-beat-003,card_003
+CHG-004,300.00,USD,succeeded,true,true,2026-04-05T16:20:00Z,Custom beat production,cus-beat-004,card_004
+CHG-005,125.00,USD,succeeded,true,true,2026-05-18T11:00:00Z,5-beat pack license,cus-beat-005,card_005
+CHG-006,250.00,USD,succeeded,true,true,2026-06-22T13:30:00Z,Drop intro music,cus-beat-006,card_006
+CHG-007,180.00,USD,succeeded,true,true,2026-07-30T15:45:00Z,Theme music license,cus-beat-007,card_007
+CHG-008,90.00,USD,succeeded,true,true,2026-08-15T10:00:00Z,Short film score,cus-beat-008,card_008
+CHG-009,220.00,USD,succeeded,true,true,2026-09-10T14:00:00Z,Mobile game soundtrack,cus-beat-009,card_009
+CHG-010,110.00,USD,succeeded,true,true,2026-10-05T09:30:00Z,Background music pack,cus-beat-010,card_010
+CHG-011,175.00,USD,pending,false,false,2026-11-01T11:15:00Z,Holiday bundle license,cus-beat-011,card_011
+CHG-012,350.00,USD,pending,false,false,2026-11-15T16:00:00Z,Documentary score,cus-beat-012,card_012

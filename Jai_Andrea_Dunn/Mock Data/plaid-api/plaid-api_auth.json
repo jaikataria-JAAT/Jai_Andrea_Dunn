@@ -1,0 +1,52 @@
+{
+  "numbers": {
+    "ach": [
+      {
+        "account_id": "plaid-acc-chase-001",
+        "account": "4242",
+        "routing": "021000021",
+        "wire_routing": "021000021"
+      },
+      {
+        "account_id": "plaid-acc-marcus-002",
+        "account": "8899",
+        "routing": "124085244",
+        "wire_routing": "124085244"
+      }
+    ]
+  },
+  "account_owners": [
+    {
+      "account_id": "plaid-acc-chase-001",
+      "names": [
+        "Andrea Dunn"
+      ],
+      "addresses": [
+        {
+          "data": {
+            "city": "Jersey City",
+            "region": "NJ",
+            "street": "200 Washington Blvd",
+            "postal_code": "07310",
+            "country": "US"
+          },
+          "primary": true
+        }
+      ],
+      "emails": [
+        {
+          "data": "andrea.dunn@Finthesiss.ai",
+          "primary": true,
+          "type": "personal"
+        }
+      ],
+      "phone_numbers": [
+        {
+          "data": "201-555-0147",
+          "primary": true,
+          "type": "mobile"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+order_id,product_name,size,condition,sale_price,shipping,sale_date,buyer_id,platform,authentication_status
+AZ-2026-078921,Travis Scott x Air Jordan 1 Retro High Mocha,10.5,Deadstock,895.00,25.00,2026-04-22,BUY-44521,Amazon Marketplace,Passed
+AZ-2026-065432,Travis Scott x Air Jordan 1 Low OG Black Phantom,10.5,Deadstock,620.00,25.00,2026-05-18,BUY-33219,Amazon Marketplace,Passed
+AZ-2026-054321,Air Jordan 1 Retro High Shadow,10.5,Deadstock,380.00,25.00,2026-06-30,BUY-77821,Amazon Marketplace,Passed
+AZ-2026-043210,Air Jordan 1 Retro High Chicago 2015,10.5,Deadstock,515.00,25.00,2026-08-12,BUY-55678,Amazon Marketplace,Passed
+AZ-2026-032109,Air Jordan 11 Retro Concord,10.5,Deadstock,275.00,25.00,2026-09-05,BUY-99012,Amazon Marketplace,Passed
+AZ-2026-021098,Air Jordan 4 Retro Cool Grey,10.5,Deadstock,340.00,25.00,2026-10-18,BUY-22345,Amazon Marketplace,Passed
+AZ-2026-010987,Air Jordan 4 Retro Bred,10.5,VNDS,460.00,25.00,2026-11-02,BUY-66789,Amazon Marketplace,Passed
+AZ-2026-009876,New Balance 990v5 Made in USA,11,Worn 2x,138.00,25.00,2026-11-10,BUY-88901,Amazon Marketplace,Passed
+AZ-2026-008765,adidas Yeezy Boost 350 V2 Beluga,10.5,Deadstock,300.00,25.00,2026-11-20,BUY-11234,Amazon Marketplace,Passed
+AZ-2026-007654,Travis Scott x Air Jordan 1 Retro High Mocha,10.5,Deadstock,915.00,25.00,2026-11-25,BUY-44567,Amazon Marketplace,Pending
+AZ-2026-006543,Air Jordan 1 Retro High Bred Toe,10.5,Deadstock,220.00,25.00,2026-02-14,BUY-77890,Amazon Marketplace,Passed
+AZ-2026-005432,Air Jordan 1 Retro High Royal Toe,10.5,Deadstock,180.00,25.00,2026-01-08,BUY-99012,Amazon Marketplace,Passed
+AZ-2026-004321,Nike Dunk Low Syracuse,10.5,Deadstock,280.00,25.00,2025-12-20,BUY-00123,Amazon Marketplace,Passed
+AZ-2026-003210,Air Jordan 1 Retro High Chicago 2015,10.5,Deadstock,850.00,25.00,2025-11-15,BUY-11234,Amazon Marketplace,Passed
+AZ-2026-002109,Air Jordan 5 Retro Raging Bull,10.5,Deadstock,190.00,25.00,2025-10-22,BUY-22345,Amazon Marketplace,Passed
+AZ-2026-001098,New Balance 992 Grey,10.5,Deadstock,200.00,25.00,2025-09-10,BUY-33456,Amazon Marketplace,Passed

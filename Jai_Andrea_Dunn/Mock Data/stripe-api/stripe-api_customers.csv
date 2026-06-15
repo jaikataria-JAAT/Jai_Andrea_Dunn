@@ -1,0 +1,13 @@
+customer_id,name,email,created,country,currency,type
+cus-beat-001,BeatBuyer LLC,contact@beatbuyer.com,2026-01-10T08:00:00Z,US,usd,Business
+cus-beat-002,ProducerMark,mark@producerstudio.net,2026-02-15T10:00:00Z,US,usd,Individual
+cus-beat-003,SoundCloud User,user@soundcloud.com,2026-03-05T12:00:00Z,US,usd,Individual
+cus-beat-004,Studio Collective,booking@studiocollective.co,2026-04-01T09:00:00Z,US,usd,Business
+cus-beat-005,Indie Artist Jay,jay@indiemusic.com,2026-05-10T11:00:00Z,US,usd,Individual
+cus-beat-006,Local Radio,music@localradio.fm,2026-06-15T13:00:00Z,US,usd,Business
+cus-beat-007,Podcast Network,licensing@podcastnet.com,2026-07-20T14:00:00Z,US,usd,Business
+cus-beat-008,Film Student Crew,crew@filmstudent.edu,2026-08-10T10:00:00Z,US,usd,Individual
+cus-beat-009,Game Dev Studio,audio@gamedevstudio.com,2026-09-05T15:00:00Z,US,usd,Business
+cus-beat-010,YouTube Creator,biz@ytcreator.com,2026-10-01T16:00:00Z,US,usd,Business
+cus-beat-011,BeatMarketplace,sales@beatmarketplace.com,2026-10-25T09:00:00Z,US,usd,Business
+cus-beat-012,Indie Film Director,director@indiefilm.co,2026-11-10T11:00:00Z,US,usd,Individual

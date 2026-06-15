@@ -1,0 +1,13 @@
+invoice_id,invoice_number,contact_id,contact_name,type,date,due_date,status,line_amount_types,sub_total,total_tax,total,amount_due,amount_paid,currency_code,reference
+INV-2026-001,INV-001,CONT-001,BeatBuyer LLC,ACCREC,2026-01-15,2026-02-15,PAID,Inclusive,150.00,0.00,150.00,0.00,150.00,USD,Loop pack license
+INV-2026-002,INV-002,CONT-002,ProducerMark,ACCREC,2026-02-20,2026-03-20,PAID,Inclusive,200.00,0.00,200.00,0.00,200.00,USD,Drum kit exclusive
+INV-2026-003,INV-003,CONT-003,SoundCloud User,ACCREC,2026-03-10,2026-04-10,PAID,Inclusive,75.00,0.00,75.00,0.00,75.00,USD,Beat lease non-exclusive
+INV-2026-004,INV-004,CONT-004,Studio Collective,ACCREC,2026-04-05,2026-05-05,PAID,Inclusive,300.00,0.00,300.00,0.00,300.00,USD,Custom beat production
+INV-2026-005,INV-005,CONT-005,Indie Artist Jay,ACCREC,2026-05-18,2026-06-18,PAID,Inclusive,125.00,0.00,125.00,0.00,125.00,USD,5-beat pack license
+INV-2026-006,INV-006,CONT-006,Local Radio,ACCREC,2026-06-22,2026-07-22,PAID,Inclusive,250.00,0.00,250.00,0.00,250.00,USD,Drop intro music
+INV-2026-007,INV-007,CONT-007,Podcast Network,ACCREC,2026-07-30,2026-08-30,PAID,Inclusive,180.00,0.00,180.00,0.00,180.00,USD,Theme music license
+INV-2026-008,INV-008,CONT-008,Film Student Crew,ACCREC,2026-08-15,2026-09-15,PAID,Inclusive,90.00,0.00,90.00,0.00,90.00,USD,Short film score
+INV-2026-009,INV-009,CONT-009,Game Dev Studio,ACCREC,2026-09-10,2026-10-10,PAID,Inclusive,220.00,0.00,220.00,0.00,220.00,USD,Mobile game soundtrack
+INV-2026-010,INV-010,CONT-010,YouTube Creator,ACCREC,2026-10-05,2026-11-05,PAID,Inclusive,110.00,0.00,110.00,0.00,110.00,USD,Background music pack
+INV-2026-011,INV-011,CONT-011,BeatMarketplace,ACCREC,2026-11-01,2026-12-01,OPEN,Inclusive,175.00,0.00,175.00,175.00,0.00,USD,Holiday bundle license
+INV-2026-012,INV-012,CONT-012,Indie Film Director,ACCREC,2026-11-15,2026-12-15,DRAFT,Inclusive,350.00,0.00,350.00,350.00,0.00,USD,Documentary score

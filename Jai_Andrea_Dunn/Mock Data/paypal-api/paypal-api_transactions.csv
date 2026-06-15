@@ -1,0 +1,16 @@
+transaction_id,date,amount,currency,status,type,description,payer_email,payee_email,fee,net_amount
+PAY-001,2026-01-05,250.00,USD,COMPLETED,SEND,Monthly support to Amara,andrea.dunn@Finthesiss.ai,amara.dunn.howard@gmail.com,0.00,250.00
+PAY-002,2026-02-05,250.00,USD,COMPLETED,SEND,Monthly support to Amara,andrea.dunn@Finthesiss.ai,amara.dunn.howard@gmail.com,0.00,250.00
+PAY-003,2026-03-05,250.00,USD,COMPLETED,SEND,Monthly support to Amara,andrea.dunn@Finthesiss.ai,amara.dunn.howard@gmail.com,0.00,250.00
+PAY-004,2026-04-05,250.00,USD,COMPLETED,SEND,Monthly support to Amara,andrea.dunn@Finthesiss.ai,amara.dunn.howard@gmail.com,0.00,250.00
+PAY-005,2026-05-05,250.00,USD,COMPLETED,SEND,Monthly support to Amara,andrea.dunn@Finthesiss.ai,amara.dunn.howard@gmail.com,0.00,250.00
+PAY-006,2026-06-05,250.00,USD,COMPLETED,SEND,Monthly support to Amara,andrea.dunn@Finthesiss.ai,amara.dunn.howard@gmail.com,0.00,250.00
+PAY-007,2026-07-05,250.00,USD,COMPLETED,SEND,Monthly support to Amara,andrea.dunn@Finthesiss.ai,amara.dunn.howard@gmail.com,0.00,250.00
+PAY-008,2026-08-05,250.00,USD,COMPLETED,SEND,Monthly support to Amara,andrea.dunn@Finthesiss.ai,amara.dunn.howard@gmail.com,0.00,250.00
+PAY-009,2026-09-05,250.00,USD,COMPLETED,SEND,Monthly support to Amara,andrea.dunn@Finthesiss.ai,amara.dunn.howard@gmail.com,0.00,250.00
+PAY-010,2026-10-05,250.00,USD,COMPLETED,SEND,Monthly support to Amara,andrea.dunn@Finthesiss.ai,amara.dunn.howard@gmail.com,0.00,250.00
+PAY-011,2026-11-05,250.00,USD,COMPLETED,SEND,Monthly support to Amara,andrea.dunn@Finthesiss.ai,amara.dunn.howard@gmail.com,0.00,250.00
+PAY-012,2026-03-15,1450.00,USD,COMPLETED,SEND,StockX purchase - Travis Scott Mocha,andrea.dunn@Finthesiss.ai,payments@stockx.com,0.00,1450.00
+PAY-013,2026-06-22,380.00,USD,COMPLETED,RECEIVE,Sneaker sale - Jordan 1 Shadow,buyer123@gmail.com,andrea.dunn@Finthesiss.ai,11.40,368.60
+PAY-014,2026-09-10,420.00,USD,COMPLETED,RECEIVE,Sneaker sale - Yeezy 700,buyer456@gmail.com,andrea.dunn@Finthesiss.ai,12.60,407.40
+PAY-015,2026-11-18,800.00,USD,COMPLETED,RECEIVE,Sneaker resale batch Q4,buyer789@gmail.com,andrea.dunn@Finthesiss.ai,24.00,776.00
